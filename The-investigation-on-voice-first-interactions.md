@@ -9,6 +9,7 @@ The following lists the featured articles about the VUI design, tutorials and li
 - [Alexa design guide](https://developer.amazon.com/docs/alexa-design/intro.html)
 - [Functional Requirements for AVS Products](https://developer.amazon.com/docs/alexa-voice-service/functional-requirements.html)
 - [AVS UX Design Overview](https://developer.amazon.com/docs/alexa-voice-service/ux-design-overview.html)
+- [Interaction Model](https://developer.amazon.com/docs/alexa-voice-service/interaction-model.html)
 
 #### Dialog and conversation
 
