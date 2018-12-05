@@ -27,3 +27,4 @@ The following lists the featured articles about the VUI design, tutorials and li
 #### Terminology
 
 - [Shannon–Weaver model](https://en.wikipedia.org/wiki/Shannon%E2%80%93Weaver_model)
+- [Enable Cloud-Based Wake Word Verification](https://developer.amazon.com/docs/alexa-voice-service/enable-cloud-based-wake-word-verification.html)
