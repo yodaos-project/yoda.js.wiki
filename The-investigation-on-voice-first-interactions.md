@@ -1,0 +1,29 @@
+This wiki is our investigation on voice-first interactions, includes Alexa, Google Home and others.
+
+### Awesome VUI
+
+The following lists the featured articles about the VUI design, tutorials and libraries.
+
+#### Design guide
+
+- [Alexa design guide](https://developer.amazon.com/docs/alexa-design/intro.html)
+- [Functional Requirements for AVS Products](https://developer.amazon.com/docs/alexa-voice-service/functional-requirements.html)
+- [AVS UX Design Overview](https://developer.amazon.com/docs/alexa-voice-service/ux-design-overview.html)
+
+#### Dialog and conversation
+
+- [Designing for Conversation](https://developer.amazon.com/ask-resources/guided/conversational-design-workshop)
+
+#### Skill Tutorial
+
+- [Alexa: Understand the Smart Home Skill API](https://developer.amazon.com/docs/smarthome/understand-the-smart-home-skill-api.html)
+- [Alexa: Understand the Video Skill API](https://developer.amazon.com/docs/video/understand-the-video-skill-api.html)
+- [Alexa: Understand the Music Skill API](https://developer.amazon.com/docs/music-skills/understand-the-music-skill-api.html)
+
+#### SDK
+
+- [alexa/avs-device-sdk](https://github.com/alexa/avs-device-sdk)
+
+#### Terminology
+
+- [Shannon–Weaver model](https://en.wikipedia.org/wiki/Shannon%E2%80%93Weaver_model)
