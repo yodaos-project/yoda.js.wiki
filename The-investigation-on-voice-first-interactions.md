@@ -10,6 +10,7 @@ The following lists the featured articles about the VUI design, tutorials and li
 - [Functional Requirements for AVS Products](https://developer.amazon.com/docs/alexa-voice-service/functional-requirements.html)
 - [AVS UX Design Overview](https://developer.amazon.com/docs/alexa-voice-service/ux-design-overview.html)
 - [Interaction Model](https://developer.amazon.com/docs/alexa-voice-service/interaction-model.html)
+- [Overcoming bias in Voice UI](https://medium.com/design-intelligence/overcoming-bias-in-voice-ui-36fda08ba551)
 
 #### Dialog and conversation
 
@@ -20,6 +21,12 @@ The following lists the featured articles about the VUI design, tutorials and li
 - [Alexa: Understand the Smart Home Skill API](https://developer.amazon.com/docs/smarthome/understand-the-smart-home-skill-api.html)
 - [Alexa: Understand the Video Skill API](https://developer.amazon.com/docs/video/understand-the-video-skill-api.html)
 - [Alexa: Understand the Music Skill API](https://developer.amazon.com/docs/music-skills/understand-the-music-skill-api.html)
+
+#### Tools
+
+- [Thestoryline](https://thestoryline.io/)
+- [Sayspring](https://www.sayspring.com/)
+- [Backendless](https://backendless.com/developing-alexa-skill-without-writing-any-code-part1-codeless-in-backendless-mbaas/): Create voice interface programs without writing any code.
 
 #### SDK
 
