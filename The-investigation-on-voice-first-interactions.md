@@ -24,8 +24,8 @@ The following lists the featured articles about the VUI design, tutorials and li
 
 #### Tools
 
-- [Thestoryline](https://thestoryline.io/)
-- [Sayspring](https://www.sayspring.com/)
+- [Thestoryline](https://thestoryline.io/) Simple user interface mapping tool to create Amazon Alexa skills.
+- [Sayspring](https://www.sayspring.com/) Create interactive voice prototypes for Amazon Alexa and Google Home.
 - [Backendless](https://backendless.com/developing-alexa-skill-without-writing-any-code-part1-codeless-in-backendless-mbaas/): Create voice interface programs without writing any code.
 
 #### SDK
@@ -36,3 +36,4 @@ The following lists the featured articles about the VUI design, tutorials and li
 
 - [Shannon–Weaver model](https://en.wikipedia.org/wiki/Shannon%E2%80%93Weaver_model)
 - [Enable Cloud-Based Wake Word Verification](https://developer.amazon.com/docs/alexa-voice-service/enable-cloud-based-wake-word-verification.html)
+- [VoiceXML](https://www.w3.org/TR/2007/REC-voicexml21-20070619/)
