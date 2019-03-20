@@ -1,3 +1,0 @@
-- 新手引导
-- 内部文档
-  - [系统事件](https://github.com/yodaos-project/yodart/wiki/%E7%B3%BB%E7%BB%9F%E4%BA%8B%E4%BB%B6)
